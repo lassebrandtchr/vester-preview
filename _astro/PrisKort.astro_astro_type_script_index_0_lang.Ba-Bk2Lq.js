@@ -1,0 +1,1 @@
+import{t as e}from"./priser.CGDb1DpD.js";e();
