@@ -1,0 +1,1 @@
+import"./detaljer.B_FB_1FL.js";
